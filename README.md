@@ -25,7 +25,7 @@ Drop the skill into any AI that accepts custom instructions or skill files. Live
 After the gates it can build:
 
 - Ranked Gate 4 tables
-- MFTP target cards (eval table, inputs, true M breakdown, advice paragraph)
+- MFTP (modified fair trading value) target cards (eval table, inputs, true M breakdown, advice paragraph)
 - Clock-window odds
 - Squeeze ratings
 - Back-tests
